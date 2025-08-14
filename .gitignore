@@ -1,0 +1,36 @@
+@"
+# Python env/cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+
+# Data & outputs (كبير/مؤقت)
+data/
+datasets/
+artifacts/
+outputs/
+logs/
+checkpoints/
+*.log
+
+# Models & binaries ثقيلة
+*.keras
+*.h5
+*.hdf5
+*.ckpt*
+*.pb
+*.tflite
+*.pt
+*.onnx
+*.pkl
+*.joblib
+
+# Other caches
+.cache/
+"@ | Out-File -Encoding utf8 .gitignore
